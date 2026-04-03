@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Apaysanado</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="sidebar" class="sidebar">
+  <a href="index.html">Início</a>
+  <a href="pages/quarto.html">Quarto de Milha</a>
+  <a href="pages/crioulo.html">Cavalo Crioulo</a>
+  <a href="pages/gado.html">Gado Hereford</a>
+</div>
+
+<div class="menu" onclick="toggleMenu()">☰</div>
+
+<div class="background">
+  <h1 class="titulo">APAYSANADO</h1>
+
+  <div class="cards">
+    <div class="card" onclick="go('pages/quarto.html')">
+      <img src="assets/cavalo1.jpg">
+      <p>Quarto de Milha</p>
+    </div>
+
+    <div class="card" onclick="go('pages/crioulo.html')">
+      <img src="assets/cavalo2.jpg">
+      <p>Cavalo Crioulo</p>
+    </div>
+
+    <div class="card" onclick="go('pages/gado.html')">
+      <img src="assets/gado.jpg">
+      <p>Gado Hereford</p>
+    </div>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

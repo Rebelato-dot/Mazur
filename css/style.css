@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.background {
+  height: 100vh;
+  background: url("../assets/fundo.jpg") center/cover no-repeat;
+  position: relative;
+}
+
+.background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+.sidebar {
+  position: fixed;
+  left: -250px;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background: #111;
+  padding-top: 60px;
+  transition: 0.3s;
+  z-index: 3;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 15px;
+  text-decoration: none;
+}
+
+.sidebar.active {
+  left: 0;
+}
+
+.menu {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 28px;
+  background: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.titulo {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 48px;
+  z-index: 2;
+}
+
+.cards {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 50px;
+  z-index: 2;
+}
+
+.card {
+  text-align: center;
+  color: white;
+  cursor: pointer;
+}
+
+.card img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 8px solid rgba(255,255,255,0.3);
+}
+
+.card p {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
